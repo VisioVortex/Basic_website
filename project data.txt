@@ -1,0 +1,188 @@
+Project: Basic HTML Website (Fake Content)
+Website Name
+
+NovaTech Studio
+
+Navigation (same on all pages)
+Home
+Projects
+Articles
+Contact
+
+1. Homepage (index.html)
+Header
+
+Logo/Brand:
+NovaTech Studio
+
+Tagline:
+Building simple and effective digital solutions.
+
+Hero Section
+
+Heading:
+Welcome to NovaTech Studio
+
+Text:
+We create modern web experiences, explore new technologies, and share knowledge through practical projects and articles.
+
+Button Text:
+Explore Projects
+
+About Section
+
+Heading:
+About Us
+
+Content:
+NovaTech Studio is a small web development team focused on creating useful websites, learning new technologies, and helping developers improve their skills.
+
+Services Section
+
+Heading:
+What We Do
+
+Web Development
+
+Creating responsive and user-friendly websites.
+
+UI Design
+
+Planning clean layouts and better user experiences.
+
+Learning Resources
+
+Sharing tutorials and development articles.
+
+Statistics Section
+
+Projects Completed: 25+
+
+Articles Published: 50+
+
+Happy Clients: 30+
+
+Footer
+
+Copyright:
+© 2026 NovaTech Studio. All rights reserved.
+
+2. Projects Page (projects.html)
+Page Title
+
+Our Projects
+
+Project 1
+
+Name:
+Personal Portfolio Website
+
+Description:
+A simple portfolio website created with HTML, CSS, and JavaScript to showcase skills and projects.
+
+Technology:
+HTML, CSS, JavaScript
+
+Project 2
+
+Name:
+Task Management App
+
+Description:
+A productivity application that helps users organize daily tasks and manage their workflow.
+
+Technology:
+React, Node.js, MongoDB
+
+Project 3
+
+Name:
+Online Book Store
+
+Description:
+An e-commerce website concept for browsing and purchasing books online.
+
+Technology:
+HTML, CSS, JavaScript
+
+3. Articles Page (articles.html)
+Article 1
+
+Title:
+How to Start Learning Web Development
+
+Date:
+June 10, 2026
+
+Content:
+Web development starts with understanding HTML, CSS, and JavaScript. Building small projects is one of the best ways to improve skills.
+
+Article 2
+
+Title:
+Why Semantic HTML Matters
+
+Date:
+June 5, 2026
+
+Content:
+Semantic HTML helps developers create websites with better structure, accessibility, and SEO performance.
+
+Article 3
+
+Title:
+Frontend vs Backend Development
+
+Date:
+May 28, 2026
+
+Content:
+Frontend focuses on user interfaces while backend handles servers, databases, and application logic.
+
+4. Contact Page (contact.html)
+Contact Information
+
+Heading:
+Get In Touch
+
+Name:
+Alex Johnson
+
+Email:
+hello@novatechstudio.com
+
+Phone:
++1 555 123 4567
+
+Address:
+123 Digital Street, California, USA
+
+Contact Form Fields
+
+Name
+
+Email
+
+Subject
+
+Message
+
+Submit Button
+
+SEO Meta Tags Data
+
+Website Title:
+
+NovaTech Studio | Web Development Projects
+
+Meta Description:
+
+NovaTech Studio creates web development projects, shares programming articles, and provides digital solutions.
+
+Keywords:
+
+web development, HTML projects, frontend development, programming, technology
+
+Author:
+
+NovaTech Studio
